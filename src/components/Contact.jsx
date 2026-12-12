@@ -102,7 +102,7 @@ export default function Contact() {
             <div className="flex flex-col gap-1">
               <a
                 target="_blank"
-                href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%EC%8B%9C%20%EB%8F%99%ED%83%84%EC%A7%80%EC%84%B1%EB%A1%9C%2011%20705%ED%98%B8/address/14145679.6457103,4467649.0458933,%EA%B2%BD%EA%B8%B0%EB%8F%84%20%ED%99%94%EC%84%B1%EC%8B%9C%20%EB%8F%99%ED%83%84%EC%A7%80%EC%84%B1%EB%A1%9C%2011,new?c=15.00,0,0,0,dh&isCorrectAnswer=true"
+                href="https://map.naver.com/p/search/%ED%99%94%EC%84%B1%EC%8B%9C%20%EB%8F%99%ED%83%84%EC%A7%80%EC%84%B1%EB%A1%9C%2011%20703%ED%98%B8"
               >
                 <div className="flex justify-center ml-4 gap-2">
                   <svg
